@@ -11,7 +11,7 @@ const Projects = () => {
       title: 'KLITIKCRAFT',
       subtitle: 'Minecraft Server',
       description: 'A feature-rich Minecraft server with custom plugins, optimized performance, and an engaged community. Built with custom Java plugins and server-side optimizations.',
-      image: 'https://6a141f76086634e36999c2d4.imgix.net/file_00000000e038720ba146c02f83c9b867.png',
+      image: 'https://6a141f76086634e36999c2d4.imgix.net/klitkcraft%20join%20now.png',
       icon: Gamepad2,
       color: 'from-purple-600 to-indigo-600',
       features: ['Custom Plugins', 'Server Optimization', 'Community Management'],
